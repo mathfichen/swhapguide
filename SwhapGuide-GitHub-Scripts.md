@@ -634,9 +634,9 @@ This actions will trigger an archival request (called "Save Code Now") in the So
 
 Once your repository has been processed (it should'nt take more than a couple of minutes), your legacy code is forever safely archived on the Software Heritage universal archive. You can search for its archive location using its URL in Software Heritage[^11]. Your code now has a unique identifier called _SWHID_[^12] (Software Heritage IDentifier), that can be used for example to cite your code in an academic paper. This _SWHID_ can be found clicking on the `Permalink` tab on the right side of your archived code page.
 
-The Github action will also generate two badges, that will be displayed on the `READ.ME` page of your repository, allowing anyone visiting it to click on them and get access to its archive on Software Heritage (See figure 12). 
+The Github action will also generate two badges, that will be displayed on the `READ.ME` page of your repository, allowing anyone visiting it to click on them and get access to its archive on Software Heritage (See figure below). 
 
-![View of the _Permalink_tab](./media2/20_SWHbadges.png){#fig:badge .centered width=0.4\textwidth}
+![Software Heritage archival badges](./media2/21_badges.png){#fig:badge .centered width=0.4\textwidth}
 
 
 [^12]: https://archive.softwareheritage.org/browse/search/
