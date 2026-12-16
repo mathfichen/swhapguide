@@ -467,7 +467,7 @@ If the dryrun ran successfully, you are now ready to run the `Build SourceCode +
 In the `Action` tab, select the workflow `Build SourceCode + Publish` and click on `Run workflow`.
 
 If the script ran successfully, a green check mark will appear next to it in the `Actions` section of your repository. 
-You should now have two branches, the `main` branch and the `SourceCode` branch. The `SourceCode` branch is an orphan branch, meaning it did not inherit previous commits from the main branch. It should display the latest version of your software ; the previous versions are flagged as individua releases in the development history of the branch.  
+You should now have two branches, the `main` branch and the `SourceCode` branch. The `SourceCode` branch is an orphan branch, meaning it did not inherit previous commits from the main branch. It should display the latest version of your software ; the previous versions are flagged as individual releases in the development history of the branch.  
 
 
 In case of failure
@@ -636,6 +636,7 @@ Once your repository has been processed (it should'nt take more than a couple of
 
 The Github action will also generate two badges, that will be displayed on the `READ.ME` page of your repository, allowing anyone visiting it to click on them and get access to its archive on Software Heritage (See figure 12). 
 
+![View of the _Permalink_tab](./media2/20_SWHbadges.png){#fig:badge .centered width=0.4\textwidth}
 
 
 [^12]: https://archive.softwareheritage.org/browse/search/
@@ -659,7 +660,7 @@ Your legacy code is now forever safely archived on the Software Heritage univers
 
 Also on the `Permalink` tab, you can click on the two `archived` badges and retrieve a markdown code snippet. Use these code snippets in the README of your final software repository. This will display the badges on the first page of your repository, allowing anyone visiting it to click on them and get access to its archive on Software Heritage (See figure 12).
 
-![View of the _Permalink_tab](./media2/20_SWHbadges.png){#fig:badge .centered width=0.4\textwidth}
+
 -->
 
 
