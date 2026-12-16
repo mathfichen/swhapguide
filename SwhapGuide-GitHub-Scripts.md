@@ -357,7 +357,7 @@ Fields in version_history.csv cannot be left empty. If you miss one information 
 ![version_history.](./media2/14_version_history.png){#fig:version_history}
 
 ### CodeMeta
-The CodeMeta project defines a standard JSON structure for software metadata. Once your code will be archived, this JSON will allow your code to be more easily discovered by search engines (including the Software Heritage search engine). You can generate such a JSON file using the CodeMeta generator[^9]. You can see best practices for filling in the data in the paragraph below. 
+The CodeMeta project defines a standard JSON structure for software metadata. Once your code will be archived, this JSON will allow your code to be more easily discovered by search engines (including the Software Heritage search engine). Contrarily to other metadata files, codemeta.json has to be placed at the root of the repository (and not in the metadata folder), so that it can be visible to search engines. You can generate such a JSON file using the CodeMeta generator[^9]. You can see best practices for filling in the data in the paragraph below. 
 
 [^9]: See the Code Meta project at https://codemeta.github.io/ and the Code Meta Generator at https://codemeta.github.io/codemeta-generator/ 
 
@@ -626,7 +626,23 @@ To facilitate the search of the created repository, add the "software-heritage",
 Trigger the Software Heritage Acquisition {#sec:archive}
 ==================================
 
-Even though Software Heritage automatically archives any repository publicly available on Github we suggest yout to specifically schedule it to make sure everything runs smoothly. To do so, visit the Software Heritage "Save code now" page[^10], and submit the URL of your software final repository. 
+Even though Software Heritage automatically archives any repository publicly available on Github we suggest yout to specifically trigger it to make sure everything runs smoothly. 
+Once again, go to the `Actions` tab in Github, and trigger the action called `Archive on Software Heritage`. 
+
+This actions will trigger an archival request (called "Save Code Now") in the Software Heritage Archive. You can check that the archival request has been taken into account, by visiting the "Save Code Now" page [^10]; your repository URL should appeared in the queue.  
+[^11]: https://archive.softwareheritage.org/save/list/
+
+Once your repository has been processed (it should'nt take more than a couple of minutes), your legacy code is forever safely archived on the Software Heritage universal archive. You can search for its archive location using its URL in Software Heritage[^11]. Your code now has a unique identifier called _SWHID_[^12] (Software Heritage IDentifier), that can be used for example to cite your code in an academic paper. This _SWHID_ can be found clicking on the `Permalink` tab on the right side of your archived code page.
+
+The Github action will also generate two badges, that will be displayed on the `READ.ME` page of your repository, allowing anyone visiting it to click on them and get access to its archive on Software Heritage (See figure 12). 
+
+
+
+[^12]: https://archive.softwareheritage.org/browse/search/
+[^13]: See https://docs.softwareheritage.org/devel/swh-model/persistent-identifiers.html for more information on the SWHID
+
+<!--
+To do so, visit the Software Heritage "Save code now" page[^10], and submit the URL of your software final repository. 
 
 [^10]: https://archive.softwareheritage.org/save/
 
@@ -644,7 +660,7 @@ Your legacy code is now forever safely archived on the Software Heritage univers
 Also on the `Permalink` tab, you can click on the two `archived` badges and retrieve a markdown code snippet. Use these code snippets in the README of your final software repository. This will display the badges on the first page of your repository, allowing anyone visiting it to click on them and get access to its archive on Software Heritage (See figure 12).
 
 ![View of the _Permalink_tab](./media2/20_SWHbadges.png){#fig:badge .centered width=0.4\textwidth}
-
+-->
 
 
 ### Congrats
